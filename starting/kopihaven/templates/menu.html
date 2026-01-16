@@ -1,0 +1,129 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Menu - Kopi Haven{% endblock %}
+
+{% block content %}
+
+ <div id="blog-carousel" class="carousel slide overlay-bottom" data-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img class="w-100" src="{% static 'img/carousel-1.jpg' %}" alt="Image">
+                    <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+                        <h2 class="text-primary font-weight-medium m-0">Melayani Pesanan</h2>
+                        <h1 class="display-1 text-white m-0">Kopi</h1>
+                        <h2 class="text-white m-0">* Sejak 2025 *</h2>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img class="w-100" src="{% static 'img/carousel-2.jpg' %}" alt="Image">
+                    <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+                        <h2 class="text-primary font-weight-medium m-0">Teman kamu</h2>
+                        <h1 class="display-1 text-white m-0">Ngerjain Tugas dan Hangout</h1>
+                        <h2 class="text-white m-0">KOPI HAVEN SELALU HADIR UNTUK MU</h2>
+                    </div>
+                </div>
+            </div>
+            <a class="carousel-control-prev" href="#blog-carousel" data-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </a>
+            <a class="carousel-control-next" href="#blog-carousel" data-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </a>
+        </div>
+    <div class="container-fluid page-header mb-5 position-relative overlay-bottom">
+        <div class="d-flex flex-column align-items-center justify-content-center pt-0 pt-lg-5" style="min-height: 200px">
+            <h1 class="display-4 mb-3 mt-0 mt-lg-5 text-white text-uppercase">Menu & Harga</h1>
+            <div class="d-inline-flex mb-lg-5">
+                <p class="m-0 text-white"><a class="text-white" href="{% url 'index' %}">Home</a></p>
+                <p class="m-0 text-white px-2">/</p>
+                <p class="m-0 text-white">Menu</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid pt-5">
+        <div class="container">
+            <div class="section-title">
+                <h4 class="text-primary text-uppercase" style="letter-spacing: 5px;">Menu & Harga</h4>
+                <h1 class="display-4">Harga Bersahabat</h1>
+            </div>
+            <div class="row">
+                
+                <div class="col-lg-6">
+                    <h1 class="mb-5">Hot Coffee</h1>
+                    
+                    <div class="row align-items-center mb-5">
+                        <div class="col-4 col-sm-3">
+                            <img class="w-100 rounded-circle mb-3 mb-sm-0" src="{% static 'img/hot-1.jpeg' %}" alt="">
+                            <h5 class="menu-price">5k</h5>
+                        </div>
+                        <div class="col-8 col-sm-9">
+                            <h4>Espresso</h4>
+                            <p class="m-0">Satu shot penuh karakter. Paduan rasa pahit, asam, dan manis yang seimbang.</p>
+                        </div>
+                    </div>
+
+                    <div class="row align-items-center mb-5">
+                        <div class="col-4 col-sm-3">
+                            <img class="w-100 rounded-circle mb-3 mb-sm-0" src="{% static 'img/hot-2.jpg' %}" alt="">
+                            <h5 class="menu-price">15k</h5>
+                        </div>
+                        <div class="col-8 col-sm-9">
+                            <h4>Hot Latte</h4>
+                            <p class="m-0">Perpaduan espresso yang nendang dengan kelembutan susu segar yang di-steam.</p>
+                        </div>
+                    </div>
+
+                    <div class="row align-items-center mb-5">
+                        <div class="col-4 col-sm-3">
+                            <img class="w-100 rounded-circle mb-3 mb-sm-0" src="{% static 'img/hot-3.jpg' %}" alt="">
+                            <h5 class="menu-price">20k</h5>
+                        </div>
+                        <div class="col-8 col-sm-9">
+                            <h4>Cappucino</h4>
+                            <p class="m-0">Klasik yang tak pernah salah. Perpaduan seimbang espresso, susu hangat, dan foam tebal.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <h1 class="mb-5">Cold Coffee</h1>
+                    
+                    <div class="row align-items-center mb-5">
+                        <div class="col-4 col-sm-3">
+                            <img class="w-100 rounded-circle mb-3 mb-sm-0" src="{% static 'img/ice-1.jpeg' %}" alt="">
+                            <h5 class="menu-price">17k</h5>
+                        </div>
+                        <div class="col-8 col-sm-9">
+                            <h4>Iced Latte</h4>
+                            <p class="m-0">Perpaduan harmonis antara double shot espresso kami yang bold dengan susu segar dingin.</p>
+                        </div>
+                    </div>
+
+                    <div class="row align-items-center mb-5">
+                        <div class="col-4 col-sm-3">
+                            <img class="w-100 rounded-circle mb-3 mb-sm-0" src="{% static 'img/ice-2.jpeg' %}" alt="">
+                            <h5 class="menu-price">22k</h5>
+                        </div>
+                        <div class="col-8 col-sm-9">
+                            <h4>Iced Cappucino</h4>
+                            <p class="m-0">Espresso dingin dan susu segar, dimahkotai dengan lapisan cold foam yang tebal.</p>
+                        </div>
+                    </div>
+
+                    <div class="row align-items-center mb-5">
+                        <div class="col-4 col-sm-3">
+                            <img class="w-100 rounded-circle mb-3 mb-sm-0" src="{% static 'img/ice-3.jpeg' %}" alt="">
+                            <h5 class="menu-price">25k</h5>
+                        </div>
+                        <div class="col-8 col-sm-9">
+                            <h4>Affogato</h4>
+                            <p class="m-0">Satu scoop es krim vanila lembut yang 'tenggelam' disiram shot espresso panas.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    {% endblock %}

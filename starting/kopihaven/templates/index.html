@@ -1,0 +1,244 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<div class="container-fluid p-0 mb-5">
+        <div id="blog-carousel" class="carousel slide overlay-bottom" data-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img class="w-100" src="{% static 'img/carousel-1.jpg' %}" alt="Image">
+                    <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+                        <h2 class="text-primary font-weight-medium m-0">Melayani Pesanan</h2>
+                        <h1 class="display-1 text-white m-0">Kopi</h1>
+                        <h2 class="text-white m-0">* Sejak 2025 *</h2>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img class="w-100" src="{% static 'img/carousel-2.jpg' %}" alt="Image">
+                    <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+                        <h2 class="text-primary font-weight-medium m-0">Teman kamu</h2>
+                        <h1 class="display-1 text-white m-0">Ngerjain Tugas dan Hangout</h1>
+                        <h2 class="text-white m-0">KOPI HAVEN SELALU HADIR UNTUK MU</h2>
+                    </div>
+                </div>
+            </div>
+            <a class="carousel-control-prev" href="#blog-carousel" data-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </a>
+            <a class="carousel-control-next" href="#blog-carousel" data-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </a>
+        </div>
+    </div>
+    <!-- ABOUT -->
+    <div class="container-fluid py-5">
+        <div class="container">
+            <div class="section-title">
+                <h4 class="text-primary text-uppercase" style="letter-spacing: 5px;">About Us</h4>
+                <h1 class="display-4">Melayani Sejak 2025</h1>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 py-0 py-lg-5">
+                    <h1 class="mb-3">Our Story</h1>
+                    <h5 class="mb-3">Kami percaya bahwa kopi enak tidak harus rumit. Di Kopi Haven, kami menyajikan biji kopi pilihan lokal dengan penuh cinta, untuk membuat harimu sedikit lebih cerah.</h5>
+                    <p>Datang dari sebuah hobi mengunjungi coffeeshop, Kopi Haven hadir bukan hanya menyediakan kafein, tapi jadi sarana untuk nemenin kamu ngerjain tugas atau santai bareng teman</p>
+                </div>
+                <div class="col-lg-4 py-5 py-lg-0" style="min-height: 500px;">
+                    <div class="position-relative h-100">
+                        <img class="position-absolute w-100 h-100" src="{% static 'img/about.png' %}" style="object-fit: cover;">
+                    </div>
+                </div>
+                <div class="col-lg-4 py-0 py-lg-5">
+                    <h1 class="mb-3">Our Vision</h1>
+                    <p>Menciptakan ekosistem di mana kopi berkualitas dan ide-ide brilian bertemu.</p>
+                    <h5 class="mb-3"><i class="fa fa-check text-primary mr-3"></i>Terbuat dari Kopi Pilihan</h5>
+                    <h5 class="mb-3"><i class="fa fa-check text-primary mr-3"></i>Pelayanan Terbaik</h5>
+                    <h5 class="mb-3"><i class="fa fa-check text-primary mr-3"></i>Fasilitas Nyaman</h5>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- SERVICES -->
+    <div class="container-fluid pt-5">
+        <div class="container">
+            <div class="section-title">
+                <h4 class="text-primary text-uppercase" style="letter-spacing: 5px;">Our Services</h4>
+                <h1 class="display-4">Fresh & Organic Beans</h1>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 mb-5">
+                    <div class="row align-items-center">
+                        <div class="col-sm-5">
+                            <img class="img-fluid mb-3 mb-sm-0" src="{% static 'img/service-1.jpg' %}" alt="">
+                        </div>
+                        <div class="col-sm-7">
+                            <h4><i class="fa fa-dollar-sign service-icon"></i>Harga Yang Terjangkau</h4>
+                            <p class="m-0">Semua orang berhak mendapatkan kopi dengan harga murah dan terjangkau</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-5">
+                    <div class="row align-items-center">
+                        <div class="col-sm-5">
+                            <img class="img-fluid mb-3 mb-sm-0" src="{% static 'img/service-2.jpg' %}" alt="">
+                        </div>
+                        <div class="col-sm-7">
+                            <h4><i class="fa fa-coffee service-icon"></i>Terbuat Dari Kopi Pilihan</h4>
+                            <p class="m-0">Tidak semua biji kopi bisa masuk ke mesin espresso kami. 
+                                Melalui proses seleksi ketat dan cupping berulang kali, kami pastikan hanya biji dengan profil rasa terbaik yang sampai ke cangkir Anda.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-5">
+                    <div class="row align-items-center">
+                        <div class="col-sm-5">
+                            <img class="img-fluid mb-3 mb-sm-0" src="{% static 'img/service-3.jpg' %}" alt="">
+                        </div>
+                        <div class="col-sm-7">
+                            <h4><i class="fa fa-award service-icon"></i>Barista Berpengalaman</h4>
+                            <p class="m-0">Mesin espresso terbaik butuh operator terbaik. Barista kami bukan sekadar penekan tombol; mereka adalah artisan yang memahami sains di balik setiap ekstraksi.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-5">
+                    <div class="row align-items-center">
+                        <div class="col-sm-5">
+                            <img class="img-fluid mb-3 mb-sm-0" src="{% static 'img/service-4.jpg' %}" alt="">
+                        </div>
+                        <div class="col-sm-7">
+                            <h4><i class="fa fa-table service-icon"></i>Bisa Booking  Sebelum Datang</h4>
+                            <p class="m-0">Butuh meja dekat colokan untuk deadline hari ini? Atau pojok tenang untuk meeting online? Booking spot kerjamu sekarang.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- MENU -->
+    <div class="container-fluid pt-5">
+        <div class="container">
+            <div class="section-title">
+                <h4 class="text-primary text-uppercase" style="letter-spacing: 5px;">Menu & Harga</h4>
+                <h1 class="display-4">Harga Bersahabat</h1>
+            </div>
+            <div class="row">
+                <div class="col-lg-6">
+                    <h1 class="mb-5">Hot Coffee</h1>
+                    <div class="row align-items-center mb-5">
+                        <div class="col-4 col-sm-3">
+                            <img class="w-100 rounded-circle mb-3 mb-sm-0" src="{% static 'img/hot-1.jpeg' %}" alt="">
+                            <h5 class="menu-price">5k</h5>
+                        </div>
+                        <div class="col-8 col-sm-9">
+                            <h4>Espresso</h4>
+                            <p class="m-0">Satu shot penuh karakter. Paduan rasa pahit, asam, dan manis yang seimbang.</p>
+                        </div>
+                    </div>
+                    <div class="row align-items-center mb-5">
+                        <div class="col-4 col-sm-3">
+                            <img class="w-100 rounded-circle mb-3 mb-sm-0" src="{% static 'img/hot-2.jpg' %}" alt="">
+                            <h5 class="menu-price">15k</h5>
+                        </div>
+                        <div class="col-8 col-sm-9">
+                            <h4>Hot Latte</h4>
+                            <p class="m-0">Perpaduan espresso yang nendang dengan kelembutan susu segar yang di-steam sempurna.</p>
+                        </div>
+                    </div>
+                    <div class="row align-items-center mb-5">
+                        <div class="col-4 col-sm-3">
+                            <img class="w-100 rounded-circle mb-3 mb-sm-0" src="{% static 'img/hot-3.jpg' %}" alt="">
+                            <h5 class="menu-price">20k</h5>
+                        </div>
+                        <div class="col-8 col-sm-9">
+                            <h4>Cappucino</h4>
+                            <p class="m-0">Klasik yang tak pernah salah. Perpaduan seimbang espresso, susu hangat, dan foam tebal.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h1 class="mb-5">Cold Coffee</h1>
+                    <div class="row align-items-center mb-5">
+                        <div class="col-4 col-sm-3">
+                            <img class="w-100 rounded-circle mb-3 mb-sm-0" src="{% static 'img/ice-1.jpeg' %}" alt="">
+                            <h5 class="menu-price">17k</h5>
+                        </div>
+                        <div class="col-8 col-sm-9">
+                            <h4>Iced Latte</h4>
+                            <p class="m-0">Perpaduan harmonis antara double shot espresso kami yang bold dengan susu segar dingin.</p>
+                        </div>
+                    </div>
+                    <div class="row align-items-center mb-5">
+                        <div class="col-4 col-sm-3">
+                            <img class="w-100 rounded-circle mb-3 mb-sm-0" src="{% static 'img/ice-2.jpeg' %}" alt="">
+                            <h5 class="menu-price">22k</h5>
+                        </div>
+                        <div class="col-8 col-sm-9">
+                            <h4>Iced Cappucino</h4>
+                            <p class="m-0">Espresso dingin dan susu segar, dimahkotai dengan lapisan cold foam yang tebal.</p>
+                        </div>
+                    </div>
+                    <div class="row align-items-center mb-5">
+                        <div class="col-4 col-sm-3">
+                            <img class="w-100 rounded-circle mb-3 mb-sm-0" src="{% static 'img/ice-3.jpeg' %}" alt="">
+                            <h5 class="menu-price">25k</h5>
+                        </div>
+                        <div class="col-8 col-sm-9">
+                            <h4>Affogato</h4>
+                            <p class="m-0">Satu scoop es krim vanila lembut yang 'tenggelam' disiram shot espresso panas.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- TESTIMONI -->
+    <div class="container-fluid py-5">
+        <div class="container">
+            <div class="section-title">
+                <h4 class="text-primary text-uppercase" style="letter-spacing: 5px;">Testimoni</h4>
+                <h1 class="display-4">Pelanggan kami bilang : </h1>
+            </div>
+            <div class="owl-carousel testimonial-carousel">
+                <div class="testimonial-item">
+                    <div class="d-flex align-items-center mb-3">
+                        <img class="img-fluid" src="{% static 'img/testimoni-2.jpeg' %}" alt="">
+                        <div class="ml-3">
+                            <h4>Muhamad Jhony Agus Stiawan</h4>
+                            <i>Mahasiswa</i>
+                        </div>
+                    </div>
+                    <p class="m-0">Vibes coffeeshopnya nyaman banget, cocok buat nugas</p>
+                </div>
+                <div class="testimonial-item">
+                    <div class="d-flex align-items-center mb-3">
+                        <img class="img-fluid" src="{% static 'img/testimoni-3.jpeg' %}" alt="">
+                        <div class="ml-3">
+                            <h4>Syifa Sakinah Sofyan</h4>
+                            <i>Mahasiswa</i>
+                        </div>
+                    </div>
+                    <p class="m-0">Pelayanan ramah dan kopi enak!</p>
+                </div>
+                 <div class="testimonial-item">
+                    <div class="d-flex align-items-center mb-3">
+                        <img class="img-fluid" src="{% static 'img/testimoni-1.jpeg' %}" alt="">
+                        <div class="ml-3">
+                            <h4>Ahmad Ridho Baihaqi</h4>
+                            <i>Mahasiswa</i>
+                        </div>
+                    </div>
+                    <p class="m-0">Tempat asik buat nongkrong.</p>
+                </div>
+                 <div class="testimonial-item">
+                    <div class="d-flex align-items-center mb-3">
+                        <img class="img-fluid" src="{% static 'img/testimoni-4.jpeg' %}" alt="">
+                        <div class="ml-3">
+                            <h4>Alfaris Bahtiar</h4>
+                            <i>Mahasiswa</i>
+                        </div>
+                    </div>
+                    <p class="m-0">Harga mahasiswa banget tapi rasanya bintang lima. Spot fotonya juga aesthetic parah buat update story!</p>
+                </div>
+            </div>
+        </div>
+        {% endblock %}

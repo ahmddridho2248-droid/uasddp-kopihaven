@@ -1,0 +1,151 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}About Us - Kopi Haven{% endblock %}
+
+{% block content %}
+
+ <div id="blog-carousel" class="carousel slide overlay-bottom" data-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img class="w-100" src="{% static 'img/carousel-1.jpg' %}" alt="Image">
+                    <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+                        <h2 class="text-primary font-weight-medium m-0">Melayani Pesanan</h2>
+                        <h1 class="display-1 text-white m-0">Kopi</h1>
+                        <h2 class="text-white m-0">* Sejak 2025 *</h2>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img class="w-100" src="{% static 'img/carousel-2.jpg' %}" alt="Image">
+                    <div class="carousel-caption d-flex flex-column align-items-center justify-content-center">
+                        <h2 class="text-primary font-weight-medium m-0">Teman kamu</h2>
+                        <h1 class="display-1 text-white m-0">Ngerjain Tugas dan Hangout</h1>
+                        <h2 class="text-white m-0">KOPI HAVEN SELALU HADIR UNTUK MU</h2>
+                    </div>
+                </div>
+            </div>
+            <a class="carousel-control-prev" href="#blog-carousel" data-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </a>
+            <a class="carousel-control-next" href="#blog-carousel" data-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </a>
+        </div>
+
+    <div class="container-fluid page-header mb-5 position-relative overlay-bottom">
+        <div class="d-flex flex-column align-items-center justify-content-center pt-0 pt-lg-5" style="min-height: 200px">
+            <h1 class="display-4 mb-3 mt-0 mt-lg-5 text-white text-uppercase">About Us</h1>
+            <div class="d-inline-flex mb-lg-5">
+                <p class="m-0 text-white"><a class="text-white" href="{% url 'index' %}">Home</a></p>
+                <p class="m-0 text-white px-2">/</p>
+                <p class="m-0 text-white">About Us</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid py-5">
+        <div class="container">
+            <div class="section-title">
+                <h4 class="text-primary text-uppercase" style="letter-spacing: 5px;">About Us</h4>
+                <h1 class="display-4">Melayani Sejak 2025</h1>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 py-0 py-lg-5">
+                    <h1 class="mb-3">Our Story</h1>
+                    <h5 class="mb-3">Kami percaya bahwa kopi enak tidak harus rumit. Di Kopi Haven, kami menyajikan biji kopi pilihan lokal dengan penuh cinta.</h5>
+                    <p>Datang dari sebuah hobi mengunjungi coffeeshop, Kopi Haven hadir bukan hanya menyediakan kafein, tapi jadi sarana untuk nemenin kamu ngerjain tugas atau santai bareng teman.</p>
+                    <a href="#" class="btn btn-secondary font-weight-bold py-2 px-4 mt-2">Learn More</a>
+                </div>
+                
+                <div class="col-lg-4 py-5 py-lg-0" style="min-height: 500px;">
+                    <div class="position-relative h-100">
+                        <img class="position-absolute w-100 h-100" src="{% static 'img/about.png' %}" style="object-fit: cover;">
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 py-0 py-lg-5">
+                    <h1 class="mb-3">Our Vision</h1>
+                    <p>Menciptakan ekosistem di mana kopi berkualitas dan ide-ide brilian bertemu.</p>
+                    <h5 class="mb-3"><i class="fa fa-check text-primary mr-3"></i>Terbuat dari Kopi Pilihan</h5>
+                    <h5 class="mb-3"><i class="fa fa-check text-primary mr-3"></i>Pelayanan Terbaik</h5>
+                    <h5 class="mb-3"><i class="fa fa-check text-primary mr-3"></i>Fasilitas Nyaman</h5>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid pt-5">
+        <div class="container">
+            <div class="section-title">
+                <h4 class="text-primary text-uppercase" style="letter-spacing: 5px;">Tim Kami</h4>
+                <h1 class="display-4">Wajah di Balik Bar</h1>
+            </div>
+            <div class="row">
+                
+                <div class="col-lg-3 col-md-6 mb-5">
+                    <div class="team-item text-center" style="background: rgba(51, 33, 29, .05); padding: 30px;">
+                        <div class="position-relative mb-4">
+                            <img class="img-fluid rounded-circle w-75" src="{% static 'img/testimoni-1.jpeg' %}" style="aspect-ratio: 1 / 1; object-fit: cover;">
+                        </div>
+                        <h4 class="mb-2">Ahmad Ridho Baihaqi</h4>
+                        <p class="m-0 text-primary">Documentation</p>
+                        
+                        <div class="d-flex justify-content-center mt-3">
+                            <a class="btn btn-outline-secondary btn-social mr-2" href="#"><i class="fab fa-twitter"></i></a>
+                            <a class="btn btn-outline-secondary btn-social mr-2" href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-outline-secondary btn-social mr-2" href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a class="btn btn-outline-secondary btn-social" href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-5">
+                    <div class="team-item text-center" style="background: rgba(51, 33, 29, .05); padding: 30px;">
+                        <div class="position-relative mb-4">
+                            <img class="img-fluid rounded-circle w-75" src="{% static 'img/testimoni-2.jpeg' %}" alt="" style="aspect-ratio: 1 / 1; object-fit: cover;">
+                        </div>
+                        <h4 class="mb-2">Muhamad Jhony Agus Stiawan</h4>
+                        <p class="m-0 text-primary">Proggammer</p>
+                        <div class="d-flex justify-content-center mt-3">
+                            <a class="btn btn-outline-secondary btn-social mr-2" href="#"><i class="fab fa-twitter"></i></a>
+                            <a class="btn btn-outline-secondary btn-social mr-2" href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-outline-secondary btn-social mr-2" href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a class="btn btn-outline-secondary btn-social" href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-5">
+                    <div class="team-item text-center" style="background: rgba(51, 33, 29, .05); padding: 30px;">
+                        <div class="position-relative mb-4">
+                            <img class="img-fluid rounded-circle w-75" src="{% static 'img/testimoni-3.jpeg' %}" alt="" style="aspect-ratio: 1 / 1; object-fit: cover;">
+                        </div>
+                        <h4 class="mb-2">Syifa Sakinah Sofyan</h4>
+                        <p class="m-0 text-primary">Proggrammer</p>
+                        <div class="d-flex justify-content-center mt-3">
+                            <a class="btn btn-outline-secondary btn-social mr-2" href="#"><i class="fab fa-twitter"></i></a>
+                            <a class="btn btn-outline-secondary btn-social mr-2" href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-outline-secondary btn-social mr-2" href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a class="btn btn-outline-secondary btn-social" href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                    <div class="col-lg-3 col-md-6 mb-5">
+                    <div class="team-item text-center" style="background: rgba(51, 33, 29, .05); padding: 30px;">
+                        <div class="position-relative mb-4">
+                            <img class="img-fluid rounded-circle w-75" src="{% static 'img/testimoni-4.jpeg' %}" alt="" style="aspect-ratio: 1 / 1; object-fit: cover;">
+                        </div>
+                        <h4 class="mb-2">Alfaris Bahtiar</h4>
+                        <p class="m-0 text-primary">Research and helper</p>
+                        <div class="d-flex justify-content-center mt-3">
+                            <a class="btn btn-outline-secondary btn-social mr-2" href="#"><i class="fab fa-twitter"></i></a>
+                            <a class="btn btn-outline-secondary btn-social mr-2" href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-outline-secondary btn-social mr-2" href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a class="btn btn-outline-secondary btn-social" href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+               
+                    </div>
+                </div>
+                </div>
+        </div>
+    </div>
+   {% endblock %}
